@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T13:07:11Z",
-  "count": 1076,
+  "updated": "2026-12-01T13:59:52Z",
+  "count": 1084,
   "bills": [
     {
       "id": "FED-S-1",
@@ -1298,9 +1298,9 @@
       "title": "Budget 2025 Implementation Act, No. 2",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Economy & Finance",
-      "stageStep": 4,
-      "stageLabel": "3rd Reading",
-      "latestActivity": "At third reading in the House of Commons",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "House of Commons bill awaiting first reading in the Senate",
       "background": "A second Act to implement certain provisions of the budget tabled in Parliament on November 4, 2025",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31"
     },
@@ -1844,9 +1844,9 @@
       "title": "National Strategy on Housing for Young Canadians Act",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Housing & Municipal",
-      "stageStep": 3,
-      "stageLabel": "Committee",
-      "latestActivity": "At report stage in the House of Commons",
+      "stageStep": 4,
+      "stageLabel": "3rd Reading",
+      "latestActivity": "At third reading in the House of Commons",
       "background": "An Act to establish a national strategy on housing for young Canadians",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-227"
     },
@@ -1972,7 +1972,7 @@
       "sector": "Justice & Public Safety",
       "stageStep": 3,
       "stageLabel": "Committee",
-      "latestActivity": "At consideration in committee in the House of Commons",
+      "latestActivity": "At report stage in the House of Commons",
       "background": "An Act to amend the Criminal Code, the Corrections and Conditional Release Act and the Prisons and Reformatories Act",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-236"
     },
@@ -2392,7 +2392,7 @@
       "sector": "Labour & Social Services",
       "stageStep": 3,
       "stageLabel": "Committee",
-      "latestActivity": "At consideration in committee in the House of Commons",
+      "latestActivity": "At report stage in the House of Commons",
       "background": "An Act to establish a national framework respecting skilled trades and labour mobility",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-266"
     },
@@ -3440,9 +3440,9 @@
       "title": "Energy, Environment and Utilities Statutes Amendment Act, 2026",
       "sponsor": "Glubish — 31st Legislature, 2nd Session",
       "sector": "Energy & Environment",
-      "stageStep": 2,
-      "stageLabel": "2nd Reading",
-      "latestActivity": "2nd Reading (Nov. 25, 2026)",
+      "stageStep": 3,
+      "stageLabel": "Committee",
+      "latestActivity": "Committee (Nov. 30, 2026)",
       "background": "Active legislation before the Glubish — 31st Legislature, 2nd Session: Energy, Environment and Utilities Statutes Amendment Act, 2026.",
       "officialUrl": "https://www.assembly.ab.ca/assembly-business/bills/bills-by-legislature"
     },
@@ -3468,9 +3468,9 @@
       "title": "Justice, Public Safety and Information Statutes Amendment Act, 2026",
       "sponsor": "Amery — 31st Legislature, 2nd Session",
       "sector": "Justice & Public Safety",
-      "stageStep": 1,
-      "stageLabel": "1st Reading",
-      "latestActivity": "1st Reading (Nov. 23, 2026)",
+      "stageStep": 2,
+      "stageLabel": "2nd Reading",
+      "latestActivity": "2nd Reading (Nov. 30, 2026)",
       "background": "Active legislation before the Amery — 31st Legislature, 2nd Session: Justice, Public Safety and Information Statutes Amendment Act, 2026.",
       "officialUrl": "https://www.assembly.ab.ca/assembly-business/bills/bills-by-legislature"
     },
@@ -3482,9 +3482,9 @@
       "title": "Natural Gas Infrastructure Act",
       "sponsor": "Jean — 31st Legislature, 2nd Session",
       "sector": "Energy & Environment",
-      "stageStep": 1,
-      "stageLabel": "1st Reading",
-      "latestActivity": "1st Reading (Nov. 23, 2026)",
+      "stageStep": 2,
+      "stageLabel": "2nd Reading",
+      "latestActivity": "2nd Reading (Nov. 30, 2026)",
       "background": "Active legislation before the Jean — 31st Legislature, 2nd Session: Natural Gas Infrastructure Act.",
       "officialUrl": "https://www.assembly.ab.ca/assembly-business/bills/bills-by-legislature"
     },
@@ -3664,9 +3664,9 @@
       "title": "Alberta Personal Income Tax (Emergency Services Volunteer Tax Credits) Amendment Act, 2026",
       "sponsor": "Lunty — 31st Legislature, 2nd Session",
       "sector": "Justice & Public Safety",
-      "stageStep": 3,
-      "stageLabel": "Committee",
-      "latestActivity": "Committee (Nov. 23, 2026)",
+      "stageStep": 4,
+      "stageLabel": "3rd Reading",
+      "latestActivity": "3rd Reading (Nov. 30, 2026)",
       "background": "Active legislation before the Lunty — 31st Legislature, 2nd Session: Alberta Personal Income Tax (Emergency Services Volunteer Tax Credits) Amendment Act, 2026.",
       "officialUrl": "https://www.assembly.ab.ca/assembly-business/bills/bills-by-legislature"
     },
@@ -3713,6 +3713,20 @@
       "officialUrl": "https://www.assembly.ab.ca/assembly-business/bills/bills-by-legislature"
     },
     {
+      "id": "AB-218",
+      "jurisdiction": "AB",
+      "jurisdictionName": "Alberta",
+      "number": "Bill 218",
+      "title": "Student Financial Assistance (Interest-Free Loans) Amendment Act, 2026",
+      "sponsor": "Tejada — 31st Legislature, 2nd Session",
+      "sector": "Education & Childcare",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "1st Reading (Nov. 30, 2026)",
+      "background": "Active legislation before the Tejada — 31st Legislature, 2nd Session: Student Financial Assistance (Interest-Free Loans) Amendment Act, 2026.",
+      "officialUrl": "https://www.assembly.ab.ca/assembly-business/bills/bills-by-legislature"
+    },
+    {
       "id": "AB-PR1",
       "jurisdiction": "AB",
       "jurisdictionName": "Alberta",
@@ -3739,6 +3753,62 @@
       "latestActivity": "Royal Assent (May 14, 2026)",
       "background": "Active legislation before the Sawyer — 31st Legislature, 2nd Session: Prairie Bible Institute Amendment Act, 2026.",
       "officialUrl": "https://www.assembly.ab.ca/assembly-business/bills/bills-by-legislature"
+    },
+    {
+      "id": "ON-161",
+      "jurisdiction": "ON",
+      "jurisdictionName": "Ontario",
+      "number": "Bill 161",
+      "title": "Making Northern Ontario Highways Safer Act, 2026",
+      "sponsor": "Legislative Assembly of Ontario",
+      "sector": "Transportation & Infrastructure",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "Bill 161, Making Northern Ontario Highways Safer Act, 2026",
+      "background": "Active legislation before the Legislative Assembly of Ontario: Making Northern Ontario Highways Safer Act, 2026.",
+      "officialUrl": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-161"
+    },
+    {
+      "id": "ON-160",
+      "jurisdiction": "ON",
+      "jurisdictionName": "Ontario",
+      "number": "Bill 160",
+      "title": "Angolan Heritage Month Act, 2026",
+      "sponsor": "Legislative Assembly of Ontario",
+      "sector": "Governance & General",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "Bill 160, Angolan Heritage Month Act, 2026",
+      "background": "Active legislation before the Legislative Assembly of Ontario: Angolan Heritage Month Act, 2026.",
+      "officialUrl": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-160"
+    },
+    {
+      "id": "ON-159",
+      "jurisdiction": "ON",
+      "jurisdictionName": "Ontario",
+      "number": "Bill 159",
+      "title": "Cheyenne’s Law (Northern Highway Safety Awareness Day), 2026",
+      "sponsor": "Legislative Assembly of Ontario",
+      "sector": "Justice & Public Safety",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "Bill 159, Cheyenne’s Law (Northern Highway Safety Awareness Day), 2026",
+      "background": "Active legislation before the Legislative Assembly of Ontario: Cheyenne’s Law (Northern Highway Safety Awareness Day), 2026.",
+      "officialUrl": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-159"
+    },
+    {
+      "id": "ON-158",
+      "jurisdiction": "ON",
+      "jurisdictionName": "Ontario",
+      "number": "Bill 158",
+      "title": "Strengthening Sovereignty and Affordability Act, 2026",
+      "sponsor": "Legislative Assembly of Ontario",
+      "sector": "Housing & Municipal",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "Bill 158, Strengthening Sovereignty and Affordability Act, 2026",
+      "background": "Active legislation before the Legislative Assembly of Ontario: Strengthening Sovereignty and Affordability Act, 2026.",
+      "officialUrl": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-158"
     },
     {
       "id": "ON-157",
@@ -6401,6 +6471,20 @@
       "officialUrl": "https://www.legassembly.sk.ca/media/obro0uvn/progress-of-bills.pdf"
     },
     {
+      "id": "SK-640",
+      "jurisdiction": "SK",
+      "jurisdictionName": "Saskatchewan",
+      "number": "Bill 640",
+      "title": "The Public Interest Disclosure",
+      "sponsor": "Legislative Assembly of Saskatchewan (30th Legislature, 3rd Session)",
+      "sector": "Governance & General",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "Active on Progress of Bills",
+      "background": "Active legislation before the Legislative Assembly of Saskatchewan (30th Legislature, 3rd Session): The Public Interest Disclosure.",
+      "officialUrl": "https://www.legassembly.sk.ca/media/obro0uvn/progress-of-bills.pdf"
+    },
+    {
       "id": "MB-1",
       "jurisdiction": "MB",
       "jurisdictionName": "Manitoba",
@@ -6457,6 +6541,20 @@
       "officialUrl": "https://web2.gov.mb.ca/bills/sess/b004e.php"
     },
     {
+      "id": "MB-5",
+      "jurisdiction": "MB",
+      "jurisdictionName": "Manitoba",
+      "number": "Bill 5",
+      "title": "The Residential Tenancies Amendment Act PDF",
+      "sponsor": "Hon. Minister Sandhu Minister of Public Service Delivery",
+      "sector": "Housing & Municipal",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "",
+      "background": "Active legislation before the Hon. Minister Sandhu Minister of Public Service Delivery: The Residential Tenancies Amendment Act PDF.",
+      "officialUrl": "https://web2.gov.mb.ca/bills/sess/b005e.php"
+    },
+    {
       "id": "MB-6",
       "jurisdiction": "MB",
       "jurisdictionName": "Manitoba",
@@ -6497,6 +6595,20 @@
       "latestActivity": "",
       "background": "Active legislation before the Ms. Byram: The Missing Persons Amendment Act (Indigo Alert) PDF.",
       "officialUrl": "https://web2.gov.mb.ca/bills/sess/b200e.php"
+    },
+    {
+      "id": "MB-201",
+      "jurisdiction": "MB",
+      "jurisdictionName": "Manitoba",
+      "number": "Bill 201",
+      "title": "The Conflict of Interest (Members and Ministers) Amendment Act PDF",
+      "sponsor": "MLA Lagassé",
+      "sector": "Energy & Environment",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "",
+      "background": "Active legislation before the MLA Lagassé: The Conflict of Interest (Members and Ministers) Amendment Act PDF.",
+      "officialUrl": "https://web2.gov.mb.ca/bills/sess/b201e.php"
     },
     {
       "id": "MB-204",
