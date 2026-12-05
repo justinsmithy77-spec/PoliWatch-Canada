@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T13:13:22Z",
-  "count": 906,
+  "updated": "2026-12-05T12:55:27Z",
+  "count": 909,
   "bills": [
     {
       "id": "FED-S-1",
@@ -38,9 +38,9 @@
       "title": "An Act to amend the Weights and Measures Act, the Electricity and Gas Inspection Act, the Weights and Measures Regulations and the Electricity and Gas Inspection Regulations",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Energy & Environment",
-      "stageStep": 2,
-      "stageLabel": "2nd Reading",
-      "latestActivity": "At second reading in the House of Commons",
+      "stageStep": 3,
+      "stageLabel": "Committee",
+      "latestActivity": "At consideration in committee in the House of Commons",
       "background": "An Act to amend the Weights and Measures Act, the Electricity and Gas Inspection Act, the Weights and Measures Regulations and the Electricity and Gas Inspection Regulations",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/s-3"
     },
@@ -1438,9 +1438,9 @@
       "title": "Building Canada Strong Act",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Economy & Finance",
-      "stageStep": 1,
-      "stageLabel": "1st Reading",
-      "latestActivity": "House of Commons bill awaiting first reading in the Senate",
+      "stageStep": 2,
+      "stageLabel": "2nd Reading",
+      "latestActivity": "At second reading in the Senate",
       "background": "An Act respecting certain measures to strengthen the economy",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-39"
     },
@@ -12449,6 +12449,34 @@
       "officialUrl": "https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_223785en&process=Original&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz"
     },
     {
+      "id": "QC-190",
+      "jurisdiction": "QC",
+      "jurisdictionName": "Quebec",
+      "number": "Bill 190",
+      "title": "Parliamentary Budget Officer Act Parliamentary Budget Officer Act (PDF, 324 KB) Stages in the consideration of Bill 190",
+      "sponsor": "National Assembly of Quebec",
+      "sector": "Economy & Finance",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "",
+      "background": "Active legislation before the National Assembly of Quebec: Parliamentary Budget Officer Act Parliamentary Budget Officer Act (PDF, 324 KB) Stages in the consideration of Bill 190.",
+      "officialUrl": "https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_223897en&process=Original&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz"
+    },
+    {
+      "id": "QC-192",
+      "jurisdiction": "QC",
+      "jurisdictionName": "Quebec",
+      "number": "Bill 192",
+      "title": "An Act to provide that the territory of Ville de Québec is the ideal and preferred setting for holding leaders’ debates during election periods An Act to provide that the territory of Ville de Québec is the ideal and preferred setting for holding leaders’ debates during election periods (PDF, 220 KB) Stages in the consideration of Bill 192",
+      "sponsor": "National Assembly of Quebec",
+      "sector": "Economy & Finance",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "",
+      "background": "Active legislation before the National Assembly of Quebec: An Act to provide that the territory of Ville de Québec is the ideal and preferred setting for holding leaders’ debates during election periods An Act to provide that the territory of Ville de Québec is the ideal and preferred setting for holding leaders’ debates during election periods (PDF, 220 KB) Stages in the consideration of Bill 192.",
+      "officialUrl": "https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_223899en&process=Original&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz"
+    },
+    {
       "id": "QC-193",
       "jurisdiction": "QC",
       "jurisdictionName": "Quebec",
@@ -12460,21 +12488,35 @@
       "stageLabel": "1st Reading",
       "latestActivity": "",
       "background": "Active legislation before the National Assembly of Quebec: An Act to extend the prohibition against evicting a lessee from a dwelling and to enhance the protection of lessees during the winter period An Act to extend the prohibition against evicting a lessee from a dwelling and to enhance the protection of lessees during the winter period (PDF, 274 KB) Stages in the consideration of Bill 193.",
-      "officialUrl": "https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_223787&process=Original&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz"
+      "officialUrl": "https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_223787en&process=Original&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz"
+    },
+    {
+      "id": "QC-2",
+      "jurisdiction": "QC",
+      "jurisdictionName": "Quebec",
+      "number": "Bill 2",
+      "title": "An Act to extend the limitation on lessors’ right of eviction An Act to extend the limitation on lessors’ right of eviction (PDF, 245 KB) Stages in the consideration of Bill 2",
+      "sponsor": "National Assembly of Quebec",
+      "sector": "Governance & General",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "",
+      "background": "Active legislation before the National Assembly of Quebec: An Act to extend the limitation on lessors’ right of eviction An Act to extend the limitation on lessors’ right of eviction (PDF, 245 KB) Stages in the consideration of Bill 2.",
+      "officialUrl": "https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_223913en&process=Original&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz"
     },
     {
       "id": "QC-3",
       "jurisdiction": "QC",
       "jurisdictionName": "Quebec",
       "number": "Bill 3",
-      "title": "An Act to ensure the implementation of the agreement concerning the 44th Legislature reached between the parties represented in the National Assembly An Act to ensure the implementation of the agreement concerning the 44th Legislature reached between the parties represented in the National Assembly (PDF, 263 KB) Stages in the consideration of Bill 3",
+      "title": "An Act to ensure the implementation of the agreement concerning the 44th Legislature reached between the parties represented in the National Assembly An Act to ensure the implementation of the agreement concerning the 44th Legislature reached between the parties represented in the National Assembly Stages in the consideration of Bill 3",
       "sponsor": "National Assembly of Quebec",
       "sector": "Governance & General",
       "stageStep": 1,
       "stageLabel": "1st Reading",
       "latestActivity": "",
-      "background": "Active legislation before the National Assembly of Quebec: An Act to ensure the implementation of the agreement concerning the 44th Legislature reached between the parties represented in the National Assembly An Act to ensure the implementation of the agreement concerning the 44th Legislature reached between the parties represented in the National Assembly (PDF, 263 KB) Stages in the consideration of Bill 3.",
-      "officialUrl": "https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_223887en&process=Original&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz"
+      "background": "Active legislation before the National Assembly of Quebec: An Act to ensure the implementation of the agreement concerning the 44th Legislature reached between the parties represented in the National Assembly An Act to ensure the implementation of the agreement concerning the 44th Legislature reached between the parties represented in the National Assembly Stages in the consideration of Bill 3.",
+      "officialUrl": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C21A.PDF"
     },
     {
       "id": "NU-15",
