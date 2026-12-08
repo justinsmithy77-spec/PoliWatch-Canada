@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T13:07:48Z",
-  "count": 909,
+  "updated": "2026-12-08T13:10:56Z",
+  "count": 910,
   "bills": [
     {
       "id": "FED-S-1",
@@ -696,9 +696,9 @@
       "title": "Georgina’s Law",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Justice & Public Safety",
-      "stageStep": 2,
-      "stageLabel": "2nd Reading",
-      "latestActivity": "At second reading in the House of Commons",
+      "stageStep": 3,
+      "stageLabel": "Committee",
+      "latestActivity": "At consideration in committee in the House of Commons",
       "background": "An Act respecting national action for the prevention of intimate partner violence",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/s-242"
     },
@@ -1494,9 +1494,9 @@
       "title": "Budget 2026 Implementation Act, No. 1",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Economy & Finance",
-      "stageStep": 2,
-      "stageLabel": "2nd Reading",
-      "latestActivity": "At second reading in the House of Commons",
+      "stageStep": 3,
+      "stageLabel": "Committee",
+      "latestActivity": "At consideration in committee in the House of Commons",
       "background": "An Act to implement certain provisions of the budget tabled in Parliament on November 5, 2026",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-43"
     },
@@ -2378,7 +2378,7 @@
       "sector": "Governance & General",
       "stageStep": 3,
       "stageLabel": "Committee",
-      "latestActivity": "At consideration in committee in the House of Commons",
+      "latestActivity": "At report stage in the House of Commons",
       "background": "An Act to establish a national framework for silver alerts",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-263"
     },
@@ -3823,6 +3823,20 @@
       "latestActivity": "Royal Assent (May 14, 2026)",
       "background": "Active legislation before the Sawyer — 31st Legislature, 2nd Session: Prairie Bible Institute Amendment Act, 2026.",
       "officialUrl": "https://www.assembly.ab.ca/assembly-business/bills/bills-by-legislature"
+    },
+    {
+      "id": "ON-169",
+      "jurisdiction": "ON",
+      "jurisdictionName": "Ontario",
+      "number": "Bill 169",
+      "title": "Access to Hospital and Health Care Facility Parking Act, 2026",
+      "sponsor": "Legislative Assembly of Ontario",
+      "sector": "Healthcare",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "Bill 169, Access to Hospital and Health Care Facility Parking Act, 2026",
+      "background": "Active legislation before the Legislative Assembly of Ontario: Access to Hospital and Health Care Facility Parking Act, 2026.",
+      "officialUrl": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-169"
     },
     {
       "id": "ON-168",
