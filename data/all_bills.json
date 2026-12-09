@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T13:10:56Z",
-  "count": 910,
+  "updated": "2026-12-09T13:27:00Z",
+  "count": 918,
   "bills": [
     {
       "id": "FED-S-1",
@@ -220,9 +220,9 @@
       "title": "An Act to amend the Criminal Code (independence of the judiciary)",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Justice & Public Safety",
-      "stageStep": 2,
-      "stageLabel": "2nd Reading",
-      "latestActivity": "At second reading in the Senate",
+      "stageStep": 3,
+      "stageLabel": "Committee",
+      "latestActivity": "At consideration in committee in the Senate",
       "background": "An Act to amend the Criminal Code (independence of the judiciary)",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/s-208"
     },
@@ -528,9 +528,9 @@
       "title": "National Strategy for Soil Health Act",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Healthcare",
-      "stageStep": 2,
-      "stageLabel": "2nd Reading",
-      "latestActivity": "At second reading in the House of Commons",
+      "stageStep": 3,
+      "stageLabel": "Committee",
+      "latestActivity": "At consideration in committee in the House of Commons",
       "background": "An Act respecting the development of a national strategy for soil health protection, conservation and enhancement",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/s-230"
     },
@@ -822,9 +822,9 @@
       "title": "An Act to establish a national strategy to end energy poverty",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Energy & Environment",
-      "stageStep": 2,
-      "stageLabel": "2nd Reading",
-      "latestActivity": "At second reading in the Senate",
+      "stageStep": 3,
+      "stageLabel": "Committee",
+      "latestActivity": "At consideration in committee in the Senate",
       "background": "An Act to establish a national strategy to end energy poverty",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/s-251"
     },
@@ -1480,9 +1480,9 @@
       "title": "Grocery and Housing Affordability Act",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Housing & Municipal",
-      "stageStep": 4,
-      "stageLabel": "3rd Reading",
-      "latestActivity": "At third reading in the Senate",
+      "stageStep": 5,
+      "stageLabel": "Royal Assent",
+      "latestActivity": "Awaiting royal assent",
       "background": "An Act respecting certain measures related to affordability and housing",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-42"
     },
@@ -1499,6 +1499,20 @@
       "latestActivity": "At consideration in committee in the House of Commons",
       "background": "An Act to implement certain provisions of the budget tabled in Parliament on November 5, 2026",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-43"
+    },
+    {
+      "id": "FED-C-44",
+      "jurisdiction": "FED",
+      "jurisdictionName": "Federal (Canada)",
+      "number": "Bill C-44",
+      "title": "Appropriation Act No. 4, 2026-27",
+      "sponsor": "45th Parliament, Session 1",
+      "sector": "Economy & Finance",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "House of Commons bill awaiting first reading in the Senate",
+      "background": "An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027",
+      "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-44"
     },
     {
       "id": "FED-C-201",
@@ -1802,9 +1816,9 @@
       "title": "Relieving Grieving Parents of an Administrative Burden Act (Evan's Law)",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Housing & Municipal",
-      "stageStep": 4,
-      "stageLabel": "3rd Reading",
-      "latestActivity": "At third reading in the Senate",
+      "stageStep": 5,
+      "stageLabel": "Royal Assent",
+      "latestActivity": "Awaiting royal assent",
       "background": "An Act to amend the Employment Insurance Act and the Canada Labour Code (death of a child)",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-222"
     },
@@ -2446,9 +2460,9 @@
       "title": "Spectrum Policy Framework for Canada Act",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Governance & General",
-      "stageStep": 1,
-      "stageLabel": "1st Reading",
-      "latestActivity": "House of Commons bill awaiting first reading in the Senate",
+      "stageStep": 2,
+      "stageLabel": "2nd Reading",
+      "latestActivity": "At second reading in the Senate",
       "background": "An Act respecting the Spectrum Policy Framework for Canada",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-268"
     },
@@ -2899,6 +2913,20 @@
       "latestActivity": "Outside the Order of Precedence",
       "background": "An Act to amend the Department of Employment and Social Development Act",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-300"
+    },
+    {
+      "id": "FED-C-301",
+      "jurisdiction": "FED",
+      "jurisdictionName": "Federal (Canada)",
+      "number": "Bill C-301",
+      "title": "Rehabilitating Canada's Underground Infrastructure Act",
+      "sponsor": "45th Parliament, Session 1",
+      "sector": "Transportation & Infrastructure",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "Outside the Order of Precedence",
+      "background": "An Act to amend the Financial Administration Act (trenchless technology)",
+      "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-301"
     },
     {
       "id": "AB-1",
@@ -3825,6 +3853,48 @@
       "officialUrl": "https://www.assembly.ab.ca/assembly-business/bills/bills-by-legislature"
     },
     {
+      "id": "ON-172",
+      "jurisdiction": "ON",
+      "jurisdictionName": "Ontario",
+      "number": "Bill 172",
+      "title": "Physical Activity Tax Credit Act, 2026",
+      "sponsor": "Legislative Assembly of Ontario",
+      "sector": "Economy & Finance",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "Bill 172, Physical Activity Tax Credit Act, 2026",
+      "background": "Active legislation before the Legislative Assembly of Ontario: Physical Activity Tax Credit Act, 2026.",
+      "officialUrl": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-172"
+    },
+    {
+      "id": "ON-171",
+      "jurisdiction": "ON",
+      "jurisdictionName": "Ontario",
+      "number": "Bill 171",
+      "title": "Northern Health Travel Grant Advisory Committee Act, 2026",
+      "sponsor": "Legislative Assembly of Ontario",
+      "sector": "Healthcare",
+      "stageStep": 3,
+      "stageLabel": "Committee",
+      "latestActivity": "Bill 171, Northern Health Travel Grant Advisory Committee Act, 2026",
+      "background": "Active legislation before the Legislative Assembly of Ontario: Northern Health Travel Grant Advisory Committee Act, 2026.",
+      "officialUrl": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-171"
+    },
+    {
+      "id": "ON-170",
+      "jurisdiction": "ON",
+      "jurisdictionName": "Ontario",
+      "number": "Bill 170",
+      "title": "Automotive Heritage Month Act, 2026",
+      "sponsor": "Legislative Assembly of Ontario",
+      "sector": "Governance & General",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "Bill 170, Automotive Heritage Month Act, 2026",
+      "background": "Active legislation before the Legislative Assembly of Ontario: Automotive Heritage Month Act, 2026.",
+      "officialUrl": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-170"
+    },
+    {
       "id": "ON-169",
       "jurisdiction": "ON",
       "jurisdictionName": "Ontario",
@@ -4011,13 +4081,13 @@
       "jurisdiction": "ON",
       "jurisdictionName": "Ontario",
       "number": "Bill 156",
-      "title": "Home and Community Care Awareness Week, 2026",
+      "title": "Home and Community Care Awareness Week Act, 2026",
       "sponsor": "Legislative Assembly of Ontario",
       "sector": "Healthcare",
       "stageStep": 1,
       "stageLabel": "1st Reading",
-      "latestActivity": "Bill 156, Home and Community Care Awareness Week, 2026",
-      "background": "Active legislation before the Legislative Assembly of Ontario: Home and Community Care Awareness Week, 2026.",
+      "latestActivity": "Bill 156, Home and Community Care Awareness Week Act, 2026",
+      "background": "Active legislation before the Legislative Assembly of Ontario: Home and Community Care Awareness Week Act, 2026.",
       "officialUrl": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-156"
     },
     {
@@ -6538,6 +6608,34 @@
       "stageLabel": "1st Reading",
       "latestActivity": "Active on Progress of Bills",
       "background": "Active legislation before the Legislative Assembly of Saskatchewan (30th Legislature, 3rd Session): The Miscellaneous Statutes (Scope of.",
+      "officialUrl": "https://www.legassembly.sk.ca/media/obro0uvn/progress-of-bills.pdf"
+    },
+    {
+      "id": "SK-86",
+      "jurisdiction": "SK",
+      "jurisdictionName": "Saskatchewan",
+      "number": "Bill 86",
+      "title": "The Election Amendment Act, 2026",
+      "sponsor": "Legislative Assembly of Saskatchewan (30th Legislature, 3rd Session)",
+      "sector": "Economy & Finance",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "Active on Progress of Bills",
+      "background": "Active legislation before the Legislative Assembly of Saskatchewan (30th Legislature, 3rd Session): The Election Amendment Act, 2026.",
+      "officialUrl": "https://www.legassembly.sk.ca/media/obro0uvn/progress-of-bills.pdf"
+    },
+    {
+      "id": "SK-87",
+      "jurisdiction": "SK",
+      "jurisdictionName": "Saskatchewan",
+      "number": "Bill 87",
+      "title": "The Appropriation Act, 2026 (No. 2)",
+      "sponsor": "Legislative Assembly of Saskatchewan (30th Legislature, 3rd Session)",
+      "sector": "Economy & Finance",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "Active on Progress of Bills",
+      "background": "Active legislation before the Legislative Assembly of Saskatchewan (30th Legislature, 3rd Session): The Appropriation Act, 2026 (No. 2).",
       "officialUrl": "https://www.legassembly.sk.ca/media/obro0uvn/progress-of-bills.pdf"
     },
     {
@@ -12475,6 +12573,20 @@
       "latestActivity": "",
       "background": "Active legislation before the National Assembly of Quebec: Parliamentary Budget Officer Act Parliamentary Budget Officer Act (PDF, 324 KB) Stages in the consideration of Bill 190.",
       "officialUrl": "https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_223897en&process=Original&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz"
+    },
+    {
+      "id": "QC-191",
+      "jurisdiction": "QC",
+      "jurisdictionName": "Quebec",
+      "number": "Bill 191",
+      "title": "An Act to remove obstacles to efficiency in the health system An Act to remove obstacles to efficiency in the health system (PDF, 314 KB) Stages in the consideration of Bill 191",
+      "sponsor": "National Assembly of Quebec",
+      "sector": "Healthcare",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "",
+      "background": "Active legislation before the National Assembly of Quebec: An Act to remove obstacles to efficiency in the health system An Act to remove obstacles to efficiency in the health system (PDF, 314 KB) Stages in the consideration of Bill 191.",
+      "officialUrl": "https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_223961en&process=Original&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz"
     },
     {
       "id": "QC-192",
