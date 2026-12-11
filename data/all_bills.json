@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T13:38:20Z",
-  "count": 920,
+  "updated": "2026-12-11T13:26:10Z",
+  "count": 924,
   "bills": [
     {
       "id": "FED-S-1",
@@ -96,7 +96,7 @@
       "sector": "Economy & Finance",
       "stageStep": 3,
       "stageLabel": "Committee",
-      "latestActivity": "At consideration in committee in the Senate",
+      "latestActivity": "At report stage in the Senate",
       "background": "An Act to modernize certain regulatory and administrative processes",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/s-7"
     },
@@ -1200,9 +1200,9 @@
       "title": "Lawful Access Act, 2026",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Justice & Public Safety",
-      "stageStep": 5,
-      "stageLabel": "Royal Assent",
-      "latestActivity": "Awaiting royal assent",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "At consideration in the Senate of amendments made by the House of Commons",
       "background": "An Act respecting lawful access",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22"
     },
@@ -1438,9 +1438,9 @@
       "title": "Building Canada Strong Act",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Economy & Finance",
-      "stageStep": 2,
-      "stageLabel": "2nd Reading",
-      "latestActivity": "At second reading in the Senate",
+      "stageStep": 3,
+      "stageLabel": "Committee",
+      "latestActivity": "At consideration in committee in the Senate",
       "background": "An Act respecting certain measures to strengthen the economy",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-39"
     },
@@ -1452,9 +1452,9 @@
       "title": "Strengthening Canada's Defence Sector Act",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Economy & Finance",
-      "stageStep": 1,
-      "stageLabel": "1st Reading",
-      "latestActivity": "House of Commons bill awaiting first reading in the Senate",
+      "stageStep": 3,
+      "stageLabel": "Committee",
+      "latestActivity": "At consideration in committee in the Senate",
       "background": "An Act respecting production, procurement and investment in relation to national defence and national security",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-40"
     },
@@ -1508,9 +1508,9 @@
       "title": "Appropriation Act No. 4, 2026-27",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Economy & Finance",
-      "stageStep": 1,
-      "stageLabel": "1st Reading",
-      "latestActivity": "House of Commons bill awaiting first reading in the Senate",
+      "stageStep": 4,
+      "stageLabel": "3rd Reading",
+      "latestActivity": "At third reading in the Senate",
       "background": "An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-44"
     },
@@ -3879,6 +3879,34 @@
       "latestActivity": "Royal Assent (May 14, 2026)",
       "background": "Active legislation before the Sawyer — 31st Legislature, 2nd Session: Prairie Bible Institute Amendment Act, 2026.",
       "officialUrl": "https://www.assembly.ab.ca/assembly-business/bills/bills-by-legislature"
+    },
+    {
+      "id": "ON-174",
+      "jurisdiction": "ON",
+      "jurisdictionName": "Ontario",
+      "number": "Bill 174",
+      "title": "Advocate for Older Adults Act, 2026",
+      "sponsor": "Legislative Assembly of Ontario",
+      "sector": "Governance & General",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "Bill 174, Advocate for Older Adults Act, 2026",
+      "background": "Active legislation before the Legislative Assembly of Ontario: Advocate for Older Adults Act, 2026.",
+      "officialUrl": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-174"
+    },
+    {
+      "id": "ON-173",
+      "jurisdiction": "ON",
+      "jurisdictionName": "Ontario",
+      "number": "Bill 173",
+      "title": "Forestry Awareness Day Act, 2026",
+      "sponsor": "Legislative Assembly of Ontario",
+      "sector": "Energy & Environment",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "Bill 173, Forestry Awareness Day Act, 2026",
+      "background": "Active legislation before the Legislative Assembly of Ontario: Forestry Awareness Day Act, 2026.",
+      "officialUrl": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-173"
     },
     {
       "id": "ON-172",
@@ -6804,6 +6832,20 @@
       "stageLabel": "1st Reading",
       "latestActivity": "Active on Progress of Bills",
       "background": "Active legislation before the Legislative Assembly of Saskatchewan (30th Legislature, 3rd Session): The Public Interest Disclosure.",
+      "officialUrl": "https://www.legassembly.sk.ca/media/obro0uvn/progress-of-bills.pdf"
+    },
+    {
+      "id": "SK-641",
+      "jurisdiction": "SK",
+      "jurisdictionName": "Saskatchewan",
+      "number": "Bill 641",
+      "title": "The Power Corporation (Protection from",
+      "sponsor": "Legislative Assembly of Saskatchewan (30th Legislature, 3rd Session)",
+      "sector": "Governance & General",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "Active on Progress of Bills",
+      "background": "Active legislation before the Legislative Assembly of Saskatchewan (30th Legislature, 3rd Session): The Power Corporation (Protection from.",
       "officialUrl": "https://www.legassembly.sk.ca/media/obro0uvn/progress-of-bills.pdf"
     },
     {
@@ -12671,6 +12713,20 @@
       "latestActivity": "",
       "background": "Active legislation before the National Assembly of Quebec: An Act to ensure the implementation of the agreement concerning the 44th Legislature reached between the parties represented in the National Assembly An Act to ensure the implementation of the agreement concerning the 44th Legislature reached between the parties represented in the National Assembly Stages in the consideration of Bill 3.",
       "officialUrl": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C21A.PDF"
+    },
+    {
+      "id": "QC-4",
+      "jurisdiction": "QC",
+      "jurisdictionName": "Quebec",
+      "number": "Bill 4",
+      "title": "An Act to enable the Parliament of Québec to preserve the principle of parliamentary sovereignty with respect to Acts relating to the French language An Act to enable the Parliament of Québec to preserve the principle of parliamentary sovereignty with respect to Acts relating to the French language (PDF, 250 KB) Stages in the consideration of Bill 4",
+      "sponsor": "National Assembly of Quebec",
+      "sector": "Governance & General",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "",
+      "background": "Active legislation before the National Assembly of Quebec: An Act to enable the Parliament of Québec to preserve the principle of parliamentary sovereignty with respect to Acts relating to the French language An Act to enable the Parliament of Québec to preserve the principle of parliamentary sovereignty with respect to Acts relating to the French language (PDF, 250 KB) Stages in the consideration of Bill 4.",
+      "officialUrl": "https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_224093en&process=Original&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz"
     },
     {
       "id": "NU-15",
