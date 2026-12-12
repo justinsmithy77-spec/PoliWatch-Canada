@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T13:26:10Z",
-  "count": 924,
+  "updated": "2026-12-12T13:06:33Z",
+  "count": 925,
   "bills": [
     {
       "id": "FED-S-1",
@@ -12691,14 +12691,14 @@
       "jurisdiction": "QC",
       "jurisdictionName": "Quebec",
       "number": "Bill 2",
-      "title": "An Act to extend the limitation on lessors’ right of eviction An Act to extend the limitation on lessors’ right of eviction (PDF, 245 KB) Stages in the consideration of Bill 2",
+      "title": "An Act to extend the limitation on lessors’ right of eviction An Act to extend the limitation on lessors’ right of eviction Stages in the consideration of Bill 2",
       "sponsor": "National Assembly of Quebec",
       "sector": "Governance & General",
       "stageStep": 1,
       "stageLabel": "1st Reading",
       "latestActivity": "",
-      "background": "Active legislation before the National Assembly of Quebec: An Act to extend the limitation on lessors’ right of eviction An Act to extend the limitation on lessors’ right of eviction (PDF, 245 KB) Stages in the consideration of Bill 2.",
-      "officialUrl": "https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_223913en&process=Original&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz"
+      "background": "Active legislation before the National Assembly of Quebec: An Act to extend the limitation on lessors’ right of eviction An Act to extend the limitation on lessors’ right of eviction Stages in the consideration of Bill 2.",
+      "officialUrl": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C22A.PDF"
     },
     {
       "id": "QC-3",
@@ -12727,6 +12727,20 @@
       "latestActivity": "",
       "background": "Active legislation before the National Assembly of Quebec: An Act to enable the Parliament of Québec to preserve the principle of parliamentary sovereignty with respect to Acts relating to the French language An Act to enable the Parliament of Québec to preserve the principle of parliamentary sovereignty with respect to Acts relating to the French language (PDF, 250 KB) Stages in the consideration of Bill 4.",
       "officialUrl": "https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_224093en&process=Original&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz"
+    },
+    {
+      "id": "QC-5",
+      "jurisdiction": "QC",
+      "jurisdictionName": "Quebec",
+      "number": "Bill 5",
+      "title": "An Act to establish a minimum of three weeks of paid annual vacation An Act to establish a minimum of three weeks of paid annual vacation (PDF, 229 KB) Stages in the consideration of Bill 5",
+      "sponsor": "National Assembly of Quebec",
+      "sector": "Governance & General",
+      "stageStep": 1,
+      "stageLabel": "1st Reading",
+      "latestActivity": "",
+      "background": "Active legislation before the National Assembly of Quebec: An Act to establish a minimum of three weeks of paid annual vacation An Act to establish a minimum of three weeks of paid annual vacation (PDF, 229 KB) Stages in the consideration of Bill 5.",
+      "officialUrl": "https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_224253en&process=Original&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz"
     },
     {
       "id": "NU-15",
