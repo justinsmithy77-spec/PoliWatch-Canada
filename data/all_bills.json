@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T13:49:07Z",
+  "updated": "2026-12-15T13:30:18Z",
   "count": 925,
   "bills": [
     {
@@ -94,9 +94,9 @@
       "title": "Cutting Red Tape for All Canadians Act",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Economy & Finance",
-      "stageStep": 3,
-      "stageLabel": "Committee",
-      "latestActivity": "At report stage in the Senate",
+      "stageStep": 4,
+      "stageLabel": "3rd Reading",
+      "latestActivity": "At third reading in the Senate",
       "background": "An Act to modernize certain regulatory and administrative processes",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/s-7"
     },
@@ -1200,9 +1200,9 @@
       "title": "Lawful Access Act, 2026",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Justice & Public Safety",
-      "stageStep": 1,
-      "stageLabel": "1st Reading",
-      "latestActivity": "At consideration in the Senate of amendments made by the House of Commons",
+      "stageStep": 5,
+      "stageLabel": "Royal Assent",
+      "latestActivity": "Awaiting royal assent",
       "background": "An Act respecting lawful access",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22"
     },
@@ -1508,9 +1508,9 @@
       "title": "Appropriation Act No. 4, 2026-27",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Economy & Finance",
-      "stageStep": 4,
-      "stageLabel": "3rd Reading",
-      "latestActivity": "At third reading in the Senate",
+      "stageStep": 5,
+      "stageLabel": "Royal Assent",
+      "latestActivity": "Awaiting royal assent",
       "background": "An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-44"
     },
@@ -1802,9 +1802,9 @@
       "title": "An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Justice & Public Safety",
-      "stageStep": 2,
-      "stageLabel": "2nd Reading",
-      "latestActivity": "At second reading in the Senate",
+      "stageStep": 3,
+      "stageLabel": "Committee",
+      "latestActivity": "At consideration in committee in the Senate",
       "background": "An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-221"
     },
