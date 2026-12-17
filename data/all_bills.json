@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:46:27Z",
+  "updated": "2026-12-17T12:43:20Z",
   "count": 925,
   "bills": [
     {
@@ -754,7 +754,7 @@
       "sector": "Governance & General",
       "stageStep": 5,
       "stageLabel": "Royal Assent",
-      "latestActivity": "Awaiting royal assent",
+      "latestActivity": "Royal assent received",
       "background": "An Act respecting the recognition of wartime service",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/s-246"
     },
@@ -1202,7 +1202,7 @@
       "sector": "Justice & Public Safety",
       "stageStep": 5,
       "stageLabel": "Royal Assent",
-      "latestActivity": "Awaiting royal assent",
+      "latestActivity": "Royal assent received",
       "background": "An Act respecting lawful access",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22"
     },
@@ -1328,7 +1328,7 @@
       "sector": "Economy & Finance",
       "stageStep": 5,
       "stageLabel": "Royal Assent",
-      "latestActivity": "Awaiting royal assent",
+      "latestActivity": "Royal assent received",
       "background": "A second Act to implement certain provisions of the budget tabled in Parliament on November 4, 2025",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31"
     },
@@ -1438,9 +1438,9 @@
       "title": "Building Canada Strong Act",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Economy & Finance",
-      "stageStep": 4,
-      "stageLabel": "3rd Reading",
-      "latestActivity": "At third reading in the Senate",
+      "stageStep": 5,
+      "stageLabel": "Royal Assent",
+      "latestActivity": "Royal assent received",
       "background": "An Act respecting certain measures to strengthen the economy",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-39"
     },
@@ -1452,9 +1452,9 @@
       "title": "Strengthening Canada's Defence Sector Act",
       "sponsor": "45th Parliament, Session 1",
       "sector": "Economy & Finance",
-      "stageStep": 4,
-      "stageLabel": "3rd Reading",
-      "latestActivity": "At third reading in the Senate",
+      "stageStep": 5,
+      "stageLabel": "Royal Assent",
+      "latestActivity": "Royal assent received",
       "background": "An Act respecting production, procurement and investment in relation to national defence and national security",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-40"
     },
@@ -1482,7 +1482,7 @@
       "sector": "Housing & Municipal",
       "stageStep": 5,
       "stageLabel": "Royal Assent",
-      "latestActivity": "Awaiting royal assent",
+      "latestActivity": "Royal assent received",
       "background": "An Act respecting certain measures related to affordability and housing",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-42"
     },
@@ -1510,7 +1510,7 @@
       "sector": "Economy & Finance",
       "stageStep": 5,
       "stageLabel": "Royal Assent",
-      "latestActivity": "Awaiting royal assent",
+      "latestActivity": "Royal assent received",
       "background": "An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-44"
     },
@@ -1776,7 +1776,7 @@
       "sector": "Justice & Public Safety",
       "stageStep": 5,
       "stageLabel": "Royal Assent",
-      "latestActivity": "Awaiting royal assent",
+      "latestActivity": "Royal assent received",
       "background": "An Act to amend the Department of Foreign Affairs, Trade and Development Act, the Justice for Victims of Corrupt Foreign Officials Act (Sergei Magnitsky Law) and the Special Economic Measures Act",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-219"
     },
@@ -1818,7 +1818,7 @@
       "sector": "Housing & Municipal",
       "stageStep": 5,
       "stageLabel": "Royal Assent",
-      "latestActivity": "Awaiting royal assent",
+      "latestActivity": "Royal assent received",
       "background": "An Act to amend the Employment Insurance Act and the Canada Labour Code (death of a child)",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-222"
     },
@@ -1930,7 +1930,7 @@
       "sector": "Economy & Finance",
       "stageStep": 5,
       "stageLabel": "Royal Assent",
-      "latestActivity": "Awaiting royal assent",
+      "latestActivity": "Royal assent received",
       "background": "An Act to amend the Financial Administration Act and to make consequential amendments to other Acts (debt forgiveness registry)",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-230"
     },
